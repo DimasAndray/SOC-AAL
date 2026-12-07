@@ -6,7 +6,6 @@ werefilledwit.org
 cdn.bootcdn.net
 xred.mooo.com
 ahoravideo-endpoint.com
-privatproxy-cdn.com
 privatproxy-blog.com
 privatproxy-endpoint.com
 fairu-cdn.com
